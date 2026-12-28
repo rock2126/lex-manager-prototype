@@ -1,0 +1,16 @@
+{
+  "projectName": "LEX 交易后台",
+  "gsrVersion": "gsr/4137/",
+  "pageCount": 115,
+  "missingPages": [],
+  "missingPageData": [],
+  "localizedFonts": [
+    "UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuFuYMZg.ttf",
+    "UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfMZg.ttf",
+    "pe03MImSLYBIv1o4X1M8cc8GBv5q.ttf",
+    "pe0qMImSLYBIv1o4X1M8cfe6.ttf"
+  ],
+  "localizedVendorScripts": [
+    "_assets/vendor/axhub.0.1.0.js"
+  ]
+}

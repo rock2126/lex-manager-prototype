@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="robots" content="noindex, nofollow"/>
+   <title>多配置取值优先级</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="_runtime/gsr/4137/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/多配置取值优先级/styles.css" type="text/css" rel="stylesheet"/>
+    <script type="text/javascript">
+        AXSHARE_HOST_URL = '';
+        AXSHARE_HOST_SECURE_URL = '';
+        ACCOUNT_SERVICE_URL = '';
+        ACCOUNT_SERVICE_SECURE_URL = '';
+        ON_PREM_LDAP_ENABLED = 'false';
+        AXSHARE_CLIENT_URL = ''
+</script><script src="_runtime/gsr/4137/scripts/jquery-3.7.1.min.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/axQuery.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/globals.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axutils.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/annotation.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/axQuery.std.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/doc.js"></script>
+    <script src="_runtime/gsr/4137/scripts/messagecenter.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/events.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/recording.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/action.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/expr.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/geometry.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/flyout.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/model.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/repeater.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/sto.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/utils.temp.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/variables.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/drag.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/move.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/visibility.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/style.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/adaptive.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/tree.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/init.temp.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/legacy.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/viewer.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/math.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/多配置取值优先级/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return '_runtime/gsr/4137/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return '_runtime/gsr/4137/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+
+<script>
+    $(document).ready(function(){
+        $("iframe").each(function( index ) {
+            var iframeSrc = $(this).attr('src') || '';
+            if(iframeSrc.indexOf('http:') != -1){
+                $(this).attr('scrolling', 'auto');
+                $(this).css('overflow', 'auto');
+                $(this).attr('src', 'about:blank');
+            }
+        });
+    });
+</script></head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u0" class="ax_default paragraph transition notrs">
+        <div id="u0_div" class=""></div>
+        <div id="u0_text" class="text ">
+          <p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">LEX系统会有部分设置涉及到取值优先级的情况，详见以下说明：</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Negreta', 'Arial Normal', 'Arial', sans-serif;font-weight:700;">1、账户组 &gt;&gt; 交易品种</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">同一交易品种包含在多个配置中，按照顺序由上往下读取各个配置：</span></p><ul><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">设置非默认参数的配置优先于启用默认参数的配置</span></li><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">存在多个配置都设置了非默认参数，则针对交易品种的配置优先于组或一类或全部交易品种的配置</span></li><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">如上，不存在单个交易品种的配置，则取最后一个配置的参数。</span></li></ul><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#02790E;">注：同一条交易品种的配置可能会存在多个规则，每个规则都是有效的，需依次读取并判断取值：</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#02790E;">如可能存在：Forex/*,Index/*,XAUUSD</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">&nbsp;</span><span style="font-family:'Arial Negreta', 'Arial Normal', 'Arial', sans-serif;font-weight:700;">举例说明</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">假设设置如下：</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">1）EURUSD 最小手数为0.1；2）*USD 最小手数为1；3）Forex/* 最小手数为2；4）*最小手数为5</span></p><ul><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">从上往下的顺序是：1）2）3）4），则最小手数取值0.1手</span></li><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">假设EURUSD最小手数启用默认值或删除，从上往下顺序不变，最小手数取值5手</span></li><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">更改顺序为2）4）1）3），最小手数取值为2手。</span></li></ul><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Negreta', 'Arial Normal', 'Arial', sans-serif;font-weight:700;">2、账户组 &gt;&gt; 手续费</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#038810;">若同一交易品种包含在多条配置中，则最终手续费 = 配置1的手续费 + 配置2的手续费 + ……</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#038810;">即所有配置的手续费加总</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#038810;">2025/03/27</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;">&nbsp;</span><span style="font-family:'Arial Negreta', 'Arial Normal', 'Arial', sans-serif;font-weight:700;">举例说明</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#02790E;">假设设置如下：</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#02790E;">1）EURUSD 手续费为0-100手1 USD；2）*USD 手续费为0-100手收2 USD；3）Forex/* 手续费为0-100手收3 USD；4）* 手续费为0-100手收4 USD</span></p><ul><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#02790E;">交易1手 EURUSD 收取1 + 2+ 3 + 4 = 10 USD</span></li><li style=""><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;color:#02790E;">假设将 EURUSD 的配置删除，则交易交易1手 EURUSD 收取 2+ 3 + 4 = 9 USD</span></li></ul><p><span style="font-family:'Arial Negreta', 'Arial Normal', 'Arial', sans-serif;font-weight:700;color:#026E0D;">2025/05/15</span></p><p><span style="font-family:'Arial Normal', 'Arial', sans-serif;font-weight:400;"><br></span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Table) -->
+      <div id="u1" class="ax_default">
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u2" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u2.svg" id="u2_img" class="img generatedImage" viewbox="0 0 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(242, 242, 242, 1)" stroke="none" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" class="stroke" />
+          </svg>
+          <div id="u2_text" class="text ">
+            <p><span>参数类型</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u3" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u3.svg" id="u3_img" class="img generatedImage" viewbox="198 0 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(242, 242, 242, 1)" stroke="none" transform="matrix(1 0 0 1 198 0 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 0 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 0 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 0 )" class="stroke" />
+          </svg>
+          <div id="u3_text" class="text ">
+            <p><span>参数项</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u4" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u4.svg" id="u4_img" class="img generatedImage" viewbox="0 30 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 30 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 30 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 30 )" class="stroke" />
+          </svg>
+          <div id="u4_text" class="text ">
+            <p><span>基本信息</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u5" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u5.svg" id="u5_img" class="img generatedImage" viewbox="198 30 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 30 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 30 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 30 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 30 )" class="stroke" />
+          </svg>
+          <div id="u5_text" class="text ">
+            <p><span>市场深度</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u6" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u6.svg" id="u6_img" class="img generatedImage" viewbox="0 60 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 60 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 60 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 60 )" class="stroke" />
+          </svg>
+          <div id="u6_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u7" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u7.svg" id="u7_img" class="img generatedImage" viewbox="198 60 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 60 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 60 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 60 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 60 )" class="stroke" />
+          </svg>
+          <div id="u7_text" class="text ">
+            <p><span>点差</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u8" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u8.svg" id="u8_img" class="img generatedImage" viewbox="0 90 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 90 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 90 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 90 )" class="stroke" />
+          </svg>
+          <div id="u8_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u9" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u9.svg" id="u9_img" class="img generatedImage" viewbox="198 90 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 90 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 90 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 90 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 90 )" class="stroke" />
+          </svg>
+          <div id="u9_text" class="text ">
+            <p><span>点差偏移</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u10" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u10.svg" id="u10_img" class="img generatedImage" viewbox="0 120 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 120 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 120 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 120 )" class="stroke" />
+          </svg>
+          <div id="u10_text" class="text ">
+            <p><span>交易</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u11" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u11.svg" id="u11_img" class="img generatedImage" viewbox="198 120 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 120 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 120 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 120 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 120 )" class="stroke" />
+          </svg>
+          <div id="u11_text" class="text ">
+            <p><span>成交模式</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u12" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u12.svg" id="u12_img" class="img generatedImage" viewbox="0 150 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 150 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 150 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 150 )" class="stroke" />
+          </svg>
+          <div id="u12_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u13" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u13.svg" id="u13_img" class="img generatedImage" viewbox="198 150 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 150 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 150 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 150 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 150 )" class="stroke" />
+          </svg>
+          <div id="u13_text" class="text ">
+            <p><span>交易权限</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u14" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u14.svg" id="u14_img" class="img generatedImage" viewbox="0 180 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 180 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 180 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 180 )" class="stroke" />
+          </svg>
+          <div id="u14_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u15" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u15.svg" id="u15_img" class="img generatedImage" viewbox="198 180 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 180 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 180 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 180 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 180 )" class="stroke" />
+          </svg>
+          <div id="u15_text" class="text ">
+            <p><span>订单类型</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u16" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u16.svg" id="u16_img" class="img generatedImage" viewbox="0 210 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 210 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 210 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 210 )" class="stroke" />
+          </svg>
+          <div id="u16_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u17" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u17.svg" id="u17_img" class="img generatedImage" viewbox="198 210 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 210 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 210 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 210 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 210 )" class="stroke" />
+          </svg>
+          <div id="u17_text" class="text ">
+            <p><span>填充模式</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u18" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u18.svg" id="u18_img" class="img generatedImage" viewbox="0 240 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 240 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 240 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 240 )" class="stroke" />
+          </svg>
+          <div id="u18_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u19" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u19.svg" id="u19_img" class="img generatedImage" viewbox="198 240 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 240 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 240 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 240 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 240 )" class="stroke" />
+          </svg>
+          <div id="u19_text" class="text ">
+            <p><span>过期类型</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u20" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u20.svg" id="u20_img" class="img generatedImage" viewbox="0 270 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 270 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 270 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 270 )" class="stroke" />
+          </svg>
+          <div id="u20_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u21" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u21.svg" id="u21_img" class="img generatedImage" viewbox="198 270 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 270 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 270 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 270 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 270 )" class="stroke" />
+          </svg>
+          <div id="u21_text" class="text ">
+            <p><span>停损级别</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u22" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u22.svg" id="u22_img" class="img generatedImage" viewbox="0 300 198 33">
+
+  <path d="M 1 1  L 198 1  L 198 33  L 1 33  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 300 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 33  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 300 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 300 )" class="stroke" />
+          </svg>
+          <div id="u22_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u23" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u23.svg" id="u23_img" class="img generatedImage" viewbox="198 300 393 33">
+
+  <path d="M 1 1  L 392 1  L 392 33  L 1 33  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 300 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 33  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 300 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 300 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 33  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 300 )" class="stroke" />
+          </svg>
+          <div id="u23_text" class="text ">
+            <p><span>最小交易量</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u24" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u24.svg" id="u24_img" class="img generatedImage" viewbox="0 333 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 333 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 333 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 333 )" class="stroke" />
+          </svg>
+          <div id="u24_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u25" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u25.svg" id="u25_img" class="img generatedImage" viewbox="198 333 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 333 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 333 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 333 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 333 )" class="stroke" />
+          </svg>
+          <div id="u25_text" class="text ">
+            <p><span>最大交易量</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u26" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u26.svg" id="u26_img" class="img generatedImage" viewbox="0 363 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 363 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 363 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 363 )" class="stroke" />
+          </svg>
+          <div id="u26_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u27" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u27.svg" id="u27_img" class="img generatedImage" viewbox="198 363 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 363 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 363 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 363 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 363 )" class="stroke" />
+          </svg>
+          <div id="u27_text" class="text ">
+            <p><span>步长</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u28" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u28.svg" id="u28_img" class="img generatedImage" viewbox="0 393 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 393 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 393 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 393 )" class="stroke" />
+          </svg>
+          <div id="u28_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u29" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u29.svg" id="u29_img" class="img generatedImage" viewbox="198 393 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 393 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 393 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 393 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 393 )" class="stroke" />
+          </svg>
+          <div id="u29_text" class="text ">
+            <p><span>同方向最大持仓量</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u30" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u30.svg" id="u30_img" class="img generatedImage" viewbox="0 423 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 423 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 423 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 423 )" class="stroke" />
+          </svg>
+          <div id="u30_text" class="text ">
+            <p><span>保证金</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u31" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u31.svg" id="u31_img" class="img generatedImage" viewbox="198 423 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 423 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 423 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 423 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 423 )" class="stroke" />
+          </svg>
+          <div id="u31_text" class="text ">
+            <p><span>初始保证金</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u32" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u32.svg" id="u32_img" class="img generatedImage" viewbox="0 453 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 453 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 453 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 453 )" class="stroke" />
+          </svg>
+          <div id="u32_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u33" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u33.svg" id="u33_img" class="img generatedImage" viewbox="198 453 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 453 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 453 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 453 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 453 )" class="stroke" />
+          </svg>
+          <div id="u33_text" class="text ">
+            <p><span>维持保证金</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u34" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u34.svg" id="u34_img" class="img generatedImage" viewbox="0 483 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 483 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 483 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 483 )" class="stroke" />
+          </svg>
+          <div id="u34_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u35" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u35.svg" id="u35_img" class="img generatedImage" viewbox="198 483 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 483 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 483 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 483 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 483 )" class="stroke" />
+          </svg>
+          <div id="u35_text" class="text ">
+            <p><span>保证金比率</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u36" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u36.svg" id="u36_img" class="img generatedImage" viewbox="0 513 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 513 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 513 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 513 )" class="stroke" />
+          </svg>
+          <div id="u36_text" class="text ">
+            <p><span>隔夜利息</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u37" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u37.svg" id="u37_img" class="img generatedImage" viewbox="198 513 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 513 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 513 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 513 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 513 )" class="stroke" />
+          </svg>
+          <div id="u37_text" class="text ">
+            <p><span>计算类型</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u38" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u38.svg" id="u38_img" class="img generatedImage" viewbox="0 543 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 543 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 543 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 543 )" class="stroke" />
+          </svg>
+          <div id="u38_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u39" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u39.svg" id="u39_img" class="img generatedImage" viewbox="198 543 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 543 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 543 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 543 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 543 )" class="stroke" />
+          </svg>
+          <div id="u39_text" class="text ">
+            <p><span>买入持仓</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u40" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u40.svg" id="u40_img" class="img generatedImage" viewbox="0 573 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 573 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 573 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 573 )" class="stroke" />
+          </svg>
+          <div id="u40_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u41" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u41.svg" id="u41_img" class="img generatedImage" viewbox="198 573 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 30  L 1 30  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 573 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 573 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 573 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 30  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 573 )" class="stroke" />
+          </svg>
+          <div id="u41_text" class="text ">
+            <p><span>卖出持仓</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u42" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u42.svg" id="u42_img" class="img generatedImage" viewbox="0 603 198 30">
+
+  <path d="M 1 1  L 198 1  L 198 29  L 1 29  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 603 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 29  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 603 )" class="stroke" />
+  <path d="M 0 0.5  L 198 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 603 )" class="stroke" />
+  <path d="M 0 29.5  L 198 29.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 0 603 )" class="stroke" />
+          </svg>
+          <div id="u42_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u43" class="ax_default table_cell1 transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E5%A4%9A%E9%85%8D%E7%BD%AE%E5%8F%96%E5%80%BC%E4%BC%98%E5%85%88%E7%BA%A7/__pid_07f3b58b-ec1/u43.svg" id="u43_img" class="img generatedImage" viewbox="198 603 393 30">
+
+  <path d="M 1 1  L 392 1  L 392 29  L 1 29  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 198 603 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 29  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 603 )" class="stroke" />
+  <path d="M 0 0.5  L 393 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 603 )" class="stroke" />
+  <path d="M 392.5 1  L 392.5 29  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 603 )" class="stroke" />
+  <path d="M 0 29.5  L 393 29.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(215, 215, 215, 1)" fill="none" transform="matrix(1 0 0 1 198 603 )" class="stroke" />
+          </svg>
+          <div id="u43_text" class="text ">
+            <p><span>隔夜利息数</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u44" class="ax_default label1 transition notrs">
+        <div id="u44_div" class=""></div>
+        <div id="u44_text" class="text ">
+          <p><span>账户组交易品种的参数配置如下：(账户组的优先于交易品种）</span></p>
+        </div>
+      </div>
+    </div>
+    <script src="_runtime/gsr/4137/scripts/axure/ios.js"></script>
+  <script type='text/javascript'>
+                    (function() {
+                        if ($axure && $axure.loadDocument) {
+                            window.parent.postMessage("isAxurePrototype", "*");
+                            var origLoadDocument = $axure.loadDocument;
+                            $axure.loadDocument = function(doc) {
+                                doc.configuration.prototypeId = '67H3OT';
+                                doc.configuration.loadFeedbackPlugin = false;
+                                doc.configuration.isAxshare = false;
+                                doc.configuration.projectName = 'LEX 交易后台';
+                                origLoadDocument(doc);
+                            };
+                        }
+                    })();
+                </script></body>
+</html>

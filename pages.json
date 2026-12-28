@@ -1,0 +1,2276 @@
+{
+  "projectName": "LEX 交易后台",
+  "prototypeId": "67H3OT",
+  "pageCount": 115,
+  "folderCount": 28,
+  "pages": [
+    {
+      "pageName": "更新记录",
+      "url": "更新记录.html",
+      "id": "g2x28x",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更新记录"
+      ]
+    },
+    {
+      "pageName": "登录",
+      "url": "登录.html",
+      "id": "vmk39x",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "登录"
+      ]
+    },
+    {
+      "pageName": "大纲",
+      "url": "大纲.html",
+      "id": "g18vwv",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "大纲"
+      ]
+    },
+    {
+      "pageName": "功能优化",
+      "url": "功能优化.html",
+      "id": "ho1x98",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "功能优化"
+      ]
+    },
+    {
+      "pageName": "表达式解析",
+      "url": "表达式解析.html",
+      "id": "fje7py",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "表达式解析"
+      ]
+    },
+    {
+      "pageName": "同步历史",
+      "url": "同步历史.html",
+      "id": "pu9sis",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "价格数据",
+        "同步历史"
+      ]
+    },
+    {
+      "pageName": "更新品种信息",
+      "url": "更新品种信息.html",
+      "id": "7yxqr3",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "网关",
+        "更新品种信息"
+      ]
+    },
+    {
+      "pageName": "浏览网关品种",
+      "url": "浏览网关品种.html",
+      "id": "rg9wvo",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "网关",
+        "浏览网关品种"
+      ]
+    },
+    {
+      "pageName": "持仓数据",
+      "url": "持仓数据.html",
+      "id": "zc09f8",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "网关",
+        "持仓数据"
+      ]
+    },
+    {
+      "pageName": "历史记录",
+      "url": "历史记录.html",
+      "id": "gihj8f",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "网关",
+        "历史记录"
+      ]
+    },
+    {
+      "pageName": "序号列使用场景及流程",
+      "url": "序号列使用场景及流程.html",
+      "id": "zx601q",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "B端控制后台",
+        "序号列使用场景及流程"
+      ]
+    },
+    {
+      "pageName": "序列号管理",
+      "url": "序列号管理.html",
+      "id": "ufxmz8",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.1.0",
+        "B端控制后台",
+        "序列号管理"
+      ]
+    },
+    {
+      "pageName": "大纲",
+      "url": "大纲_1.html",
+      "id": "39nulq",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.0.0（C++版）",
+        "大纲"
+      ]
+    },
+    {
+      "pageName": "功能优化",
+      "url": "功能优化_1.html",
+      "id": "kbnvss",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V2.0.0（C++版）",
+        "功能优化"
+      ]
+    },
+    {
+      "pageName": "大纲",
+      "url": "大纲_2.html",
+      "id": "fblspb",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "大纲"
+      ]
+    },
+    {
+      "pageName": "WEB",
+      "url": "web.html",
+      "id": "n5jmpp",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "订单列表+详情",
+        "客户端",
+        "WEB"
+      ]
+    },
+    {
+      "pageName": "APP",
+      "url": "app.html",
+      "id": "an9rby",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "订单列表+详情",
+        "客户端",
+        "APP"
+      ]
+    },
+    {
+      "pageName": "列表",
+      "url": "列表.html",
+      "id": "j7wzoi",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "订单列表+详情",
+        "柜台",
+        "列表"
+      ]
+    },
+    {
+      "pageName": "详情",
+      "url": "详情.html",
+      "id": "vfuc2c",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "订单列表+详情",
+        "柜台",
+        "详情"
+      ]
+    },
+    {
+      "pageName": "优先处理",
+      "url": "优先处理.html",
+      "id": "sypevv",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "优先处理"
+      ]
+    },
+    {
+      "pageName": "客户列表",
+      "url": "客户列表.html",
+      "id": "5e1nrs",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "其它优化",
+        "客户列表"
+      ]
+    },
+    {
+      "pageName": "交易账户",
+      "url": "交易账户.html",
+      "id": "0sh6ek",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "其它优化",
+        "交易账户"
+      ]
+    },
+    {
+      "pageName": "其它",
+      "url": "其它.html",
+      "id": "l5omfj",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "V1.0.0（C++版）",
+        "其它优化",
+        "其它"
+      ]
+    },
+    {
+      "pageName": "软件框架",
+      "url": "软件框架.html",
+      "id": "ujzfdm",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "软件框架"
+      ]
+    },
+    {
+      "pageName": "通用信息限制",
+      "url": "通用信息限制.html",
+      "id": "du5hvj",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "通用信息限制"
+      ]
+    },
+    {
+      "pageName": "【单选】支持输入的搜索的级联选择器",
+      "url": "【单选】支持输入的搜索的级联选择器.html",
+      "id": "cd6lyd",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "【单选】支持输入的搜索的级联选择器"
+      ]
+    },
+    {
+      "pageName": "【多选】支持输入的搜索的级联选择器",
+      "url": "【多选】支持输入的搜索的级联选择器.html",
+      "id": "yb49ek",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "【单选】支持输入的搜索的级联选择器",
+        "【多选】支持输入的搜索的级联选择器"
+      ]
+    },
+    {
+      "pageName": "货币表",
+      "url": "货币表.html",
+      "id": "6ty1eb",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "货币表"
+      ]
+    },
+    {
+      "pageName": "盈亏计算",
+      "url": "盈亏计算.html",
+      "id": "qvlkm9",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "相关规则说明",
+        "盈亏计算"
+      ]
+    },
+    {
+      "pageName": "浮动杠杆（保证金）",
+      "url": "浮动杠杆（保证金）.html",
+      "id": "a3i9hw",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "相关规则说明",
+        "浮动杠杆（保证金）"
+      ]
+    },
+    {
+      "pageName": "数据统计说明",
+      "url": "数据统计说明.html",
+      "id": "bao781",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "相关规则说明",
+        "数据统计说明"
+      ]
+    },
+    {
+      "pageName": "多配置取值优先级",
+      "url": "多配置取值优先级.html",
+      "id": "fpopsi",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "相关规则说明",
+        "多配置取值优先级"
+      ]
+    },
+    {
+      "pageName": "账号状态",
+      "url": "账号状态.html",
+      "id": "0f051n",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "全局",
+        "相关规则说明",
+        "账号状态"
+      ]
+    },
+    {
+      "pageName": "客户概览",
+      "url": "客户概览.html",
+      "id": "84hv3l",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "客户管理",
+        "客户概览"
+      ]
+    },
+    {
+      "pageName": "客户分布",
+      "url": "客户分布.html",
+      "id": "x5ymiz",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "客户管理",
+        "客户分布"
+      ]
+    },
+    {
+      "pageName": "客户列表",
+      "url": "客户列表_1.html",
+      "id": "pxd9yb",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "客户管理",
+        "客户列表"
+      ]
+    },
+    {
+      "pageName": "新增客户",
+      "url": "新增客户.html",
+      "id": "ulam4h",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "客户管理",
+        "客户列表",
+        "新增客户"
+      ]
+    },
+    {
+      "pageName": "客户详情",
+      "url": "客户详情.html",
+      "id": "r170l8",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "客户管理",
+        "客户列表",
+        "客户详情"
+      ]
+    },
+    {
+      "pageName": "账户概览",
+      "url": "账户概览.html",
+      "id": "yhkszh",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户概览"
+      ]
+    },
+    {
+      "pageName": "账户分布",
+      "url": "账户分布.html",
+      "id": "xf9kms",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户分布"
+      ]
+    },
+    {
+      "pageName": "账户组",
+      "url": "账户组.html",
+      "id": "3qh9jn",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户组"
+      ]
+    },
+    {
+      "pageName": "组目录",
+      "url": "组目录.html",
+      "id": "5h38op",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户组",
+        "组目录"
+      ]
+    },
+    {
+      "pageName": "新增账户组",
+      "url": "新增账户组.html",
+      "id": "t3wre1",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户组",
+        "新增账户组"
+      ]
+    },
+    {
+      "pageName": "账户组详情",
+      "url": "账户组详情.html",
+      "id": "xhusgc",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户组",
+        "账户组详情"
+      ]
+    },
+    {
+      "pageName": "账户列表",
+      "url": "账户列表.html",
+      "id": "8xiobp",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户列表"
+      ]
+    },
+    {
+      "pageName": "高级筛选",
+      "url": "高级筛选.html",
+      "id": "pnxyn0",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户列表",
+        "高级筛选"
+      ]
+    },
+    {
+      "pageName": "账户详情",
+      "url": "账户详情.html",
+      "id": "jfr5x0",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户列表",
+        "账户详情"
+      ]
+    },
+    {
+      "pageName": "新增账户",
+      "url": "新增账户.html",
+      "id": "kvbyxj",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "账户列表",
+        "新增账户"
+      ]
+    },
+    {
+      "pageName": "开户设置",
+      "url": "开户设置.html",
+      "id": "76jtzx",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "账户管理",
+        "开户设置"
+      ]
+    },
+    {
+      "pageName": "概览",
+      "url": "概览.html",
+      "id": "no4sds",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "概览"
+      ]
+    },
+    {
+      "pageName": "持仓",
+      "url": "持仓.html",
+      "id": "axlrc5",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "持仓"
+      ]
+    },
+    {
+      "pageName": "挂单",
+      "url": "挂单.html",
+      "id": "78zlp2",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "挂单"
+      ]
+    },
+    {
+      "pageName": "历史",
+      "url": "历史.html",
+      "id": "4a3bg5",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "历史"
+      ]
+    },
+    {
+      "pageName": "分析",
+      "url": "分析.html",
+      "id": "93c1ot",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "分析"
+      ]
+    },
+    {
+      "pageName": "分析（草稿）",
+      "url": "分析（草稿）.html",
+      "id": "iw7dlz",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "分析",
+        "分析（草稿）"
+      ]
+    },
+    {
+      "pageName": "订单详情",
+      "url": "订单详情.html",
+      "id": "ngy8ix",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "订单详情"
+      ]
+    },
+    {
+      "pageName": "订单详情（新）",
+      "url": "订单详情（新）.html",
+      "id": "uuyhfg",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "交易管理  hbn",
+        "订单详情（新）"
+      ]
+    },
+    {
+      "pageName": "品种列表",
+      "url": "品种列表.html",
+      "id": "c4inxu",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "品种管理  hbn",
+        "品种列表"
+      ]
+    },
+    {
+      "pageName": "编辑类别",
+      "url": "编辑类别.html",
+      "id": "11gxwf",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "品种管理  hbn",
+        "品种列表",
+        "编辑类别"
+      ]
+    },
+    {
+      "pageName": "类别交互呈现",
+      "url": "类别交互呈现.html",
+      "id": "fxwxvw",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "品种管理  hbn",
+        "品种列表",
+        "编辑类别",
+        "类别交互呈现"
+      ]
+    },
+    {
+      "pageName": "新增品种",
+      "url": "新增品种.html",
+      "id": "reovpu",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "品种管理  hbn",
+        "品种列表",
+        "新增品种"
+      ]
+    },
+    {
+      "pageName": "编辑品种",
+      "url": "编辑品种.html",
+      "id": "phh588",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "品种管理  hbn",
+        "品种列表",
+        "编辑品种"
+      ]
+    },
+    {
+      "pageName": "从第三方导入（后续版本）",
+      "url": "从第三方导入（后续版本）.html",
+      "id": "4fpv3o",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "品种管理  hbn",
+        "品种列表",
+        "从第三方导入（后续版本）"
+      ]
+    },
+    {
+      "pageName": "概览（后续版本）",
+      "url": "概览（后续版本）.html",
+      "id": "pgv9gj",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "概览（后续版本）"
+      ]
+    },
+    {
+      "pageName": "实时报价",
+      "url": "实时报价.html",
+      "id": "fdph9a",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "实时报价"
+      ]
+    },
+    {
+      "pageName": "历史报价",
+      "url": "历史报价.html",
+      "id": "o2pwv3",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "历史报价"
+      ]
+    },
+    {
+      "pageName": "权息数据",
+      "url": "权息数据.html",
+      "id": "ixv44m",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "权息数据"
+      ]
+    },
+    {
+      "pageName": "价格统计",
+      "url": "价格统计.html",
+      "id": "jg6vg1",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "价格统计"
+      ]
+    },
+    {
+      "pageName": "从第三方导入（后续版本）",
+      "url": "从第三方导入（后续版本）_1.html",
+      "id": "jt0ujb",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "从第三方导入（后续版本）"
+      ]
+    },
+    {
+      "pageName": "同步历史",
+      "url": "同步历史_1.html",
+      "id": "s66ugq",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "价格数据  hbn",
+        "同步历史"
+      ]
+    },
+    {
+      "pageName": "出入金概览",
+      "url": "出入金概览.html",
+      "id": "j4et9x",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "出入金管理",
+        "出入金概览"
+      ]
+    },
+    {
+      "pageName": "出入金",
+      "url": "出入金.html",
+      "id": "tghgob",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "出入金管理",
+        "出入金"
+      ]
+    },
+    {
+      "pageName": "时间",
+      "url": "时间.html",
+      "id": "rq1z8i",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "时间"
+      ]
+    },
+    {
+      "pageName": "假期",
+      "url": "假期.html",
+      "id": "bkvctd",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "假期"
+      ]
+    },
+    {
+      "pageName": "新增假期",
+      "url": "新增假期.html",
+      "id": "1pduht",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "假期",
+        "新增假期"
+      ]
+    },
+    {
+      "pageName": "假期新增说明",
+      "url": "假期新增说明.html",
+      "id": "ye7pne",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "假期",
+        "假期新增说明"
+      ]
+    },
+    {
+      "pageName": "杠杆",
+      "url": "杠杆.html",
+      "id": "5f0ntr",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "杠杆"
+      ]
+    },
+    {
+      "pageName": "持仓费 hbn",
+      "url": "持仓费_hbn.html",
+      "id": "3ynnvk",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "持仓费 hbn"
+      ]
+    },
+    {
+      "pageName": "网关 hbn",
+      "url": "网关_hbn.html",
+      "id": "rc8ntz",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn"
+      ]
+    },
+    {
+      "pageName": "交易和报价",
+      "url": "交易和报价.html",
+      "id": "6zev1n",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn",
+        "交易和报价"
+      ]
+    },
+    {
+      "pageName": "拆合股",
+      "url": "拆合股.html",
+      "id": "0jkp0e",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn",
+        "拆合股"
+      ]
+    },
+    {
+      "pageName": "现金分红",
+      "url": "现金分红.html",
+      "id": "vn79mv",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn",
+        "现金分红"
+      ]
+    },
+    {
+      "pageName": "隔夜利息",
+      "url": "隔夜利息.html",
+      "id": "1m7fr6",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn",
+        "隔夜利息"
+      ]
+    },
+    {
+      "pageName": "持仓数据",
+      "url": "持仓数据_1.html",
+      "id": "k8xc4k",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn",
+        "持仓数据"
+      ]
+    },
+    {
+      "pageName": "历史记录",
+      "url": "历史记录_1.html",
+      "id": "ysr5ih",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "网关 hbn",
+        "历史记录"
+      ]
+    },
+    {
+      "pageName": "路由 hbn",
+      "url": "路由_hbn.html",
+      "id": "76iil8",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "路由 hbn"
+      ]
+    },
+    {
+      "pageName": "自动化 hbn",
+      "url": "自动化_hbn.html",
+      "id": "jjh48f",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "自动化 hbn"
+      ]
+    },
+    {
+      "pageName": "防火墙",
+      "url": "防火墙.html",
+      "id": "o9dfvo",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "安全",
+        "防火墙"
+      ]
+    },
+    {
+      "pageName": "新增防火墙",
+      "url": "新增防火墙.html",
+      "id": "59dndj",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "安全",
+        "防火墙",
+        "新增防火墙"
+      ]
+    },
+    {
+      "pageName": "证书（后续版本）",
+      "url": "证书（后续版本）.html",
+      "id": "agfrmo",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "安全",
+        "证书（后续版本）"
+      ]
+    },
+    {
+      "pageName": "DDos（后续版本）",
+      "url": "ddos（后续版本）.html",
+      "id": "d6a5js",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "系统配置",
+        "安全",
+        "DDos（后续版本）"
+      ]
+    },
+    {
+      "pageName": "邮件管理",
+      "url": "邮件管理.html",
+      "id": "2eohav",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "消息中心",
+        "邮件管理"
+      ]
+    },
+    {
+      "pageName": "SMS短信",
+      "url": "sms短信.html",
+      "id": "qot9rr",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "消息中心",
+        "SMS短信"
+      ]
+    },
+    {
+      "pageName": "站内信",
+      "url": "站内信.html",
+      "id": "m71ymg",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "消息中心",
+        "站内信"
+      ]
+    },
+    {
+      "pageName": "消息通知",
+      "url": "消息通知.html",
+      "id": "d1q6by",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "消息中心",
+        "消息通知"
+      ]
+    },
+    {
+      "pageName": "意见反馈",
+      "url": "意见反馈.html",
+      "id": "gsqaws",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "消息中心",
+        "意见反馈"
+      ]
+    },
+    {
+      "pageName": "角色",
+      "url": "角色.html",
+      "id": "53ngk0",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "角色"
+      ]
+    },
+    {
+      "pageName": "新增角色",
+      "url": "新增角色.html",
+      "id": "j5dz8w",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "角色",
+        "新增角色"
+      ]
+    },
+    {
+      "pageName": "用户",
+      "url": "用户.html",
+      "id": "mo2o54",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "用户"
+      ]
+    },
+    {
+      "pageName": "新增用户",
+      "url": "新增用户.html",
+      "id": "eu8o77",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "用户",
+        "新增用户"
+      ]
+    },
+    {
+      "pageName": "修改登录密码",
+      "url": "修改登录密码.html",
+      "id": "q0ozvj",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "用户",
+        "修改登录密码"
+      ]
+    },
+    {
+      "pageName": "日志 hbn",
+      "url": "日志_hbn.html",
+      "id": "r5loxu",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "日志 hbn"
+      ]
+    },
+    {
+      "pageName": "帮助中心（后续版本）",
+      "url": "帮助中心（后续版本）.html",
+      "id": "o3wpzu",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "帮助中心（后续版本）"
+      ]
+    },
+    {
+      "pageName": "设置 hbn",
+      "url": "设置_hbn.html",
+      "id": "ttmx0x",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn"
+      ]
+    },
+    {
+      "pageName": "API KEY - Trading（暂不做）",
+      "url": "api_key_-_trading_____.html",
+      "id": "e4v3j9",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn",
+        "API KEY",
+        "API KEY - Trading（暂不做）"
+      ]
+    },
+    {
+      "pageName": "API KEY - Manager",
+      "url": "api_key_-_manager.html",
+      "id": "n6yemn",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn",
+        "API KEY",
+        "API KEY - Manager"
+      ]
+    },
+    {
+      "pageName": "合作券商（后续版本）",
+      "url": "合作券商（后续版本）.html",
+      "id": "coi3d2",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn",
+        "合作券商（后续版本）"
+      ]
+    },
+    {
+      "pageName": "个性化（第二批，待评审）",
+      "url": "个性化（第二批，待评审）.html",
+      "id": "m8s87u",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn",
+        "个性化（第二批，待评审）"
+      ]
+    },
+    {
+      "pageName": "默认配置（wjh）",
+      "url": "默认配置（wjh）.html",
+      "id": "agvp8w",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn",
+        "个性化（第二批，待评审）",
+        "默认配置（wjh）"
+      ]
+    },
+    {
+      "pageName": "Cluster（后续版本）",
+      "url": "cluster（后续版本）.html",
+      "id": "7re6cn",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "设置 hbn",
+        "Cluster（后续版本）"
+      ]
+    },
+    {
+      "pageName": "关于 hbn（后续版本）",
+      "url": "关于_hbn（后续版本）.html",
+      "id": "8cs0hy",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "关于 hbn（后续版本）"
+      ]
+    },
+    {
+      "pageName": "版本更新（wjh）",
+      "url": "版本更新（wjh）.html",
+      "id": "x32ldn",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "版本更新（wjh）"
+      ]
+    },
+    {
+      "pageName": "热门品种和游客配置",
+      "url": "热门品种和游客配置.html",
+      "id": "pczpo9",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "版本更新（wjh）",
+        "热门品种和游客配置"
+      ]
+    },
+    {
+      "pageName": "下载中心",
+      "url": "下载中心.html",
+      "id": "91i8bd",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "更多",
+        "下载中心"
+      ]
+    },
+    {
+      "pageName": "官网配置",
+      "url": "官网配置.html",
+      "id": "1fplzz",
+      "type": "Wireframe",
+      "path": [
+        "LEX Manager",
+        "PROP",
+        "官网配置"
+      ]
+    }
+  ],
+  "sitemap": [
+    {
+      "id": "",
+      "pageName": "LEX Manager",
+      "type": "Folder",
+      "url": "",
+      "children": [
+        {
+          "id": "g2x28x",
+          "pageName": "更新记录",
+          "type": "Wireframe",
+          "url": "更新记录.html"
+        },
+        {
+          "id": "vmk39x",
+          "pageName": "登录",
+          "type": "Wireframe",
+          "url": "登录.html"
+        },
+        {
+          "id": "",
+          "pageName": "V2.1.0",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "g18vwv",
+              "pageName": "大纲",
+              "type": "Wireframe",
+              "url": "大纲.html"
+            },
+            {
+              "id": "ho1x98",
+              "pageName": "功能优化",
+              "type": "Wireframe",
+              "url": "功能优化.html"
+            },
+            {
+              "id": "fje7py",
+              "pageName": "表达式解析",
+              "type": "Wireframe",
+              "url": "表达式解析.html"
+            },
+            {
+              "id": "",
+              "pageName": "价格数据",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "pu9sis",
+                  "pageName": "同步历史",
+                  "type": "Wireframe",
+                  "url": "同步历史.html"
+                }
+              ]
+            },
+            {
+              "id": "",
+              "pageName": "网关",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "7yxqr3",
+                  "pageName": "更新品种信息",
+                  "type": "Wireframe",
+                  "url": "更新品种信息.html"
+                },
+                {
+                  "id": "rg9wvo",
+                  "pageName": "浏览网关品种",
+                  "type": "Wireframe",
+                  "url": "浏览网关品种.html"
+                },
+                {
+                  "id": "zc09f8",
+                  "pageName": "持仓数据",
+                  "type": "Wireframe",
+                  "url": "持仓数据.html"
+                },
+                {
+                  "id": "gihj8f",
+                  "pageName": "历史记录",
+                  "type": "Wireframe",
+                  "url": "历史记录.html"
+                }
+              ]
+            },
+            {
+              "id": "",
+              "pageName": "B端控制后台",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "zx601q",
+                  "pageName": "序号列使用场景及流程",
+                  "type": "Wireframe",
+                  "url": "序号列使用场景及流程.html"
+                },
+                {
+                  "id": "ufxmz8",
+                  "pageName": "序列号管理",
+                  "type": "Wireframe",
+                  "url": "序列号管理.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "V2.0.0（C++版）",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "39nulq",
+              "pageName": "大纲",
+              "type": "Wireframe",
+              "url": "大纲_1.html"
+            },
+            {
+              "id": "kbnvss",
+              "pageName": "功能优化",
+              "type": "Wireframe",
+              "url": "功能优化_1.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "V1.0.0（C++版）",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "fblspb",
+              "pageName": "大纲",
+              "type": "Wireframe",
+              "url": "大纲_2.html"
+            },
+            {
+              "id": "",
+              "pageName": "订单列表+详情",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "",
+                  "pageName": "客户端",
+                  "type": "Folder",
+                  "url": "",
+                  "children": [
+                    {
+                      "id": "n5jmpp",
+                      "pageName": "WEB",
+                      "type": "Wireframe",
+                      "url": "web.html"
+                    },
+                    {
+                      "id": "an9rby",
+                      "pageName": "APP",
+                      "type": "Wireframe",
+                      "url": "app.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "",
+                  "pageName": "柜台",
+                  "type": "Folder",
+                  "url": "",
+                  "children": [
+                    {
+                      "id": "j7wzoi",
+                      "pageName": "列表",
+                      "type": "Wireframe",
+                      "url": "列表.html"
+                    },
+                    {
+                      "id": "vfuc2c",
+                      "pageName": "详情",
+                      "type": "Wireframe",
+                      "url": "详情.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sypevv",
+              "pageName": "优先处理",
+              "type": "Wireframe",
+              "url": "优先处理.html"
+            },
+            {
+              "id": "",
+              "pageName": "其它优化",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "5e1nrs",
+                  "pageName": "客户列表",
+                  "type": "Wireframe",
+                  "url": "客户列表.html"
+                },
+                {
+                  "id": "0sh6ek",
+                  "pageName": "交易账户",
+                  "type": "Wireframe",
+                  "url": "交易账户.html"
+                },
+                {
+                  "id": "l5omfj",
+                  "pageName": "其它",
+                  "type": "Wireframe",
+                  "url": "其它.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "全局",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "ujzfdm",
+              "pageName": "软件框架",
+              "type": "Wireframe",
+              "url": "软件框架.html"
+            },
+            {
+              "id": "du5hvj",
+              "pageName": "通用信息限制",
+              "type": "Wireframe",
+              "url": "通用信息限制.html"
+            },
+            {
+              "id": "cd6lyd",
+              "pageName": "【单选】支持输入的搜索的级联选择器",
+              "type": "Wireframe",
+              "url": "【单选】支持输入的搜索的级联选择器.html",
+              "children": [
+                {
+                  "id": "yb49ek",
+                  "pageName": "【多选】支持输入的搜索的级联选择器",
+                  "type": "Wireframe",
+                  "url": "【多选】支持输入的搜索的级联选择器.html"
+                }
+              ]
+            },
+            {
+              "id": "6ty1eb",
+              "pageName": "货币表",
+              "type": "Wireframe",
+              "url": "货币表.html"
+            },
+            {
+              "id": "",
+              "pageName": "相关规则说明",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "qvlkm9",
+                  "pageName": "盈亏计算",
+                  "type": "Wireframe",
+                  "url": "盈亏计算.html"
+                },
+                {
+                  "id": "a3i9hw",
+                  "pageName": "浮动杠杆（保证金）",
+                  "type": "Wireframe",
+                  "url": "浮动杠杆（保证金）.html"
+                },
+                {
+                  "id": "bao781",
+                  "pageName": "数据统计说明",
+                  "type": "Wireframe",
+                  "url": "数据统计说明.html"
+                },
+                {
+                  "id": "fpopsi",
+                  "pageName": "多配置取值优先级",
+                  "type": "Wireframe",
+                  "url": "多配置取值优先级.html"
+                },
+                {
+                  "id": "0f051n",
+                  "pageName": "账号状态",
+                  "type": "Wireframe",
+                  "url": "账号状态.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "首页（后续版本）",
+          "type": "Folder",
+          "url": ""
+        },
+        {
+          "id": "",
+          "pageName": "客户管理",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "84hv3l",
+              "pageName": "客户概览",
+              "type": "Wireframe",
+              "url": "客户概览.html"
+            },
+            {
+              "id": "x5ymiz",
+              "pageName": "客户分布",
+              "type": "Wireframe",
+              "url": "客户分布.html"
+            },
+            {
+              "id": "pxd9yb",
+              "pageName": "客户列表",
+              "type": "Wireframe",
+              "url": "客户列表_1.html",
+              "children": [
+                {
+                  "id": "ulam4h",
+                  "pageName": "新增客户",
+                  "type": "Wireframe",
+                  "url": "新增客户.html"
+                },
+                {
+                  "id": "r170l8",
+                  "pageName": "客户详情",
+                  "type": "Wireframe",
+                  "url": "客户详情.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "账户管理",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "yhkszh",
+              "pageName": "账户概览",
+              "type": "Wireframe",
+              "url": "账户概览.html"
+            },
+            {
+              "id": "xf9kms",
+              "pageName": "账户分布",
+              "type": "Wireframe",
+              "url": "账户分布.html"
+            },
+            {
+              "id": "3qh9jn",
+              "pageName": "账户组",
+              "type": "Wireframe",
+              "url": "账户组.html",
+              "children": [
+                {
+                  "id": "5h38op",
+                  "pageName": "组目录",
+                  "type": "Wireframe",
+                  "url": "组目录.html"
+                },
+                {
+                  "id": "t3wre1",
+                  "pageName": "新增账户组",
+                  "type": "Wireframe",
+                  "url": "新增账户组.html"
+                },
+                {
+                  "id": "xhusgc",
+                  "pageName": "账户组详情",
+                  "type": "Wireframe",
+                  "url": "账户组详情.html"
+                }
+              ]
+            },
+            {
+              "id": "8xiobp",
+              "pageName": "账户列表",
+              "type": "Wireframe",
+              "url": "账户列表.html",
+              "children": [
+                {
+                  "id": "pnxyn0",
+                  "pageName": "高级筛选",
+                  "type": "Wireframe",
+                  "url": "高级筛选.html"
+                },
+                {
+                  "id": "jfr5x0",
+                  "pageName": "账户详情",
+                  "type": "Wireframe",
+                  "url": "账户详情.html"
+                },
+                {
+                  "id": "kvbyxj",
+                  "pageName": "新增账户",
+                  "type": "Wireframe",
+                  "url": "新增账户.html"
+                }
+              ]
+            },
+            {
+              "id": "76jtzx",
+              "pageName": "开户设置",
+              "type": "Wireframe",
+              "url": "开户设置.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "交易管理  hbn",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "no4sds",
+              "pageName": "概览",
+              "type": "Wireframe",
+              "url": "概览.html"
+            },
+            {
+              "id": "axlrc5",
+              "pageName": "持仓",
+              "type": "Wireframe",
+              "url": "持仓.html"
+            },
+            {
+              "id": "78zlp2",
+              "pageName": "挂单",
+              "type": "Wireframe",
+              "url": "挂单.html"
+            },
+            {
+              "id": "4a3bg5",
+              "pageName": "历史",
+              "type": "Wireframe",
+              "url": "历史.html"
+            },
+            {
+              "id": "93c1ot",
+              "pageName": "分析",
+              "type": "Wireframe",
+              "url": "分析.html",
+              "children": [
+                {
+                  "id": "iw7dlz",
+                  "pageName": "分析（草稿）",
+                  "type": "Wireframe",
+                  "url": "分析（草稿）.html"
+                }
+              ]
+            },
+            {
+              "id": "ngy8ix",
+              "pageName": "订单详情",
+              "type": "Wireframe",
+              "url": "订单详情.html"
+            },
+            {
+              "id": "uuyhfg",
+              "pageName": "订单详情（新）",
+              "type": "Wireframe",
+              "url": "订单详情（新）.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "品种管理  hbn",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "c4inxu",
+              "pageName": "品种列表",
+              "type": "Wireframe",
+              "url": "品种列表.html",
+              "children": [
+                {
+                  "id": "11gxwf",
+                  "pageName": "编辑类别",
+                  "type": "Wireframe",
+                  "url": "编辑类别.html",
+                  "children": [
+                    {
+                      "id": "fxwxvw",
+                      "pageName": "类别交互呈现",
+                      "type": "Wireframe",
+                      "url": "类别交互呈现.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "reovpu",
+                  "pageName": "新增品种",
+                  "type": "Wireframe",
+                  "url": "新增品种.html"
+                },
+                {
+                  "id": "phh588",
+                  "pageName": "编辑品种",
+                  "type": "Wireframe",
+                  "url": "编辑品种.html"
+                },
+                {
+                  "id": "4fpv3o",
+                  "pageName": "从第三方导入（后续版本）",
+                  "type": "Wireframe",
+                  "url": "从第三方导入（后续版本）.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "价格数据  hbn",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "pgv9gj",
+              "pageName": "概览（后续版本）",
+              "type": "Wireframe",
+              "url": "概览（后续版本）.html"
+            },
+            {
+              "id": "fdph9a",
+              "pageName": "实时报价",
+              "type": "Wireframe",
+              "url": "实时报价.html"
+            },
+            {
+              "id": "o2pwv3",
+              "pageName": "历史报价",
+              "type": "Wireframe",
+              "url": "历史报价.html"
+            },
+            {
+              "id": "ixv44m",
+              "pageName": "权息数据",
+              "type": "Wireframe",
+              "url": "权息数据.html"
+            },
+            {
+              "id": "jg6vg1",
+              "pageName": "价格统计",
+              "type": "Wireframe",
+              "url": "价格统计.html"
+            },
+            {
+              "id": "jt0ujb",
+              "pageName": "从第三方导入（后续版本）",
+              "type": "Wireframe",
+              "url": "从第三方导入（后续版本）_1.html"
+            },
+            {
+              "id": "s66ugq",
+              "pageName": "同步历史",
+              "type": "Wireframe",
+              "url": "同步历史_1.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "出入金管理",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "j4et9x",
+              "pageName": "出入金概览",
+              "type": "Wireframe",
+              "url": "出入金概览.html"
+            },
+            {
+              "id": "tghgob",
+              "pageName": "出入金",
+              "type": "Wireframe",
+              "url": "出入金.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "风控中心（后续版本）",
+          "type": "Folder",
+          "url": ""
+        },
+        {
+          "id": "",
+          "pageName": "运营分析（后续版本）",
+          "type": "Folder",
+          "url": ""
+        },
+        {
+          "id": "",
+          "pageName": "系统配置",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "rq1z8i",
+              "pageName": "时间",
+              "type": "Wireframe",
+              "url": "时间.html"
+            },
+            {
+              "id": "bkvctd",
+              "pageName": "假期",
+              "type": "Wireframe",
+              "url": "假期.html",
+              "children": [
+                {
+                  "id": "1pduht",
+                  "pageName": "新增假期",
+                  "type": "Wireframe",
+                  "url": "新增假期.html"
+                },
+                {
+                  "id": "ye7pne",
+                  "pageName": "假期新增说明",
+                  "type": "Wireframe",
+                  "url": "假期新增说明.html"
+                }
+              ]
+            },
+            {
+              "id": "5f0ntr",
+              "pageName": "杠杆",
+              "type": "Wireframe",
+              "url": "杠杆.html"
+            },
+            {
+              "id": "3ynnvk",
+              "pageName": "持仓费 hbn",
+              "type": "Wireframe",
+              "url": "持仓费_hbn.html"
+            },
+            {
+              "id": "rc8ntz",
+              "pageName": "网关 hbn",
+              "type": "Wireframe",
+              "url": "网关_hbn.html",
+              "children": [
+                {
+                  "id": "6zev1n",
+                  "pageName": "交易和报价",
+                  "type": "Wireframe",
+                  "url": "交易和报价.html"
+                },
+                {
+                  "id": "0jkp0e",
+                  "pageName": "拆合股",
+                  "type": "Wireframe",
+                  "url": "拆合股.html"
+                },
+                {
+                  "id": "vn79mv",
+                  "pageName": "现金分红",
+                  "type": "Wireframe",
+                  "url": "现金分红.html"
+                },
+                {
+                  "id": "1m7fr6",
+                  "pageName": "隔夜利息",
+                  "type": "Wireframe",
+                  "url": "隔夜利息.html"
+                },
+                {
+                  "id": "k8xc4k",
+                  "pageName": "持仓数据",
+                  "type": "Wireframe",
+                  "url": "持仓数据_1.html"
+                },
+                {
+                  "id": "ysr5ih",
+                  "pageName": "历史记录",
+                  "type": "Wireframe",
+                  "url": "历史记录_1.html"
+                }
+              ]
+            },
+            {
+              "id": "76iil8",
+              "pageName": "路由 hbn",
+              "type": "Wireframe",
+              "url": "路由_hbn.html"
+            },
+            {
+              "id": "jjh48f",
+              "pageName": "自动化 hbn",
+              "type": "Wireframe",
+              "url": "自动化_hbn.html"
+            },
+            {
+              "id": "",
+              "pageName": "安全",
+              "type": "Folder",
+              "url": "",
+              "children": [
+                {
+                  "id": "o9dfvo",
+                  "pageName": "防火墙",
+                  "type": "Wireframe",
+                  "url": "防火墙.html",
+                  "children": [
+                    {
+                      "id": "59dndj",
+                      "pageName": "新增防火墙",
+                      "type": "Wireframe",
+                      "url": "新增防火墙.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "agfrmo",
+                  "pageName": "证书（后续版本）",
+                  "type": "Wireframe",
+                  "url": "证书（后续版本）.html"
+                },
+                {
+                  "id": "d6a5js",
+                  "pageName": "DDos（后续版本）",
+                  "type": "Wireframe",
+                  "url": "ddos（后续版本）.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "消息中心",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "2eohav",
+              "pageName": "邮件管理",
+              "type": "Wireframe",
+              "url": "邮件管理.html"
+            },
+            {
+              "id": "qot9rr",
+              "pageName": "SMS短信",
+              "type": "Wireframe",
+              "url": "sms短信.html"
+            },
+            {
+              "id": "m71ymg",
+              "pageName": "站内信",
+              "type": "Wireframe",
+              "url": "站内信.html"
+            },
+            {
+              "id": "d1q6by",
+              "pageName": "消息通知",
+              "type": "Wireframe",
+              "url": "消息通知.html"
+            },
+            {
+              "id": "gsqaws",
+              "pageName": "意见反馈",
+              "type": "Wireframe",
+              "url": "意见反馈.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "更多",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "53ngk0",
+              "pageName": "角色",
+              "type": "Wireframe",
+              "url": "角色.html",
+              "children": [
+                {
+                  "id": "j5dz8w",
+                  "pageName": "新增角色",
+                  "type": "Wireframe",
+                  "url": "新增角色.html"
+                }
+              ]
+            },
+            {
+              "id": "mo2o54",
+              "pageName": "用户",
+              "type": "Wireframe",
+              "url": "用户.html",
+              "children": [
+                {
+                  "id": "eu8o77",
+                  "pageName": "新增用户",
+                  "type": "Wireframe",
+                  "url": "新增用户.html"
+                },
+                {
+                  "id": "q0ozvj",
+                  "pageName": "修改登录密码",
+                  "type": "Wireframe",
+                  "url": "修改登录密码.html"
+                }
+              ]
+            },
+            {
+              "id": "r5loxu",
+              "pageName": "日志 hbn",
+              "type": "Wireframe",
+              "url": "日志_hbn.html"
+            },
+            {
+              "id": "o3wpzu",
+              "pageName": "帮助中心（后续版本）",
+              "type": "Wireframe",
+              "url": "帮助中心（后续版本）.html"
+            },
+            {
+              "id": "ttmx0x",
+              "pageName": "设置 hbn",
+              "type": "Wireframe",
+              "url": "设置_hbn.html",
+              "children": [
+                {
+                  "id": "",
+                  "pageName": "API KEY",
+                  "type": "Folder",
+                  "url": "",
+                  "children": [
+                    {
+                      "id": "e4v3j9",
+                      "pageName": "API KEY - Trading（暂不做）",
+                      "type": "Wireframe",
+                      "url": "api_key_-_trading_____.html"
+                    },
+                    {
+                      "id": "n6yemn",
+                      "pageName": "API KEY - Manager",
+                      "type": "Wireframe",
+                      "url": "api_key_-_manager.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "coi3d2",
+                  "pageName": "合作券商（后续版本）",
+                  "type": "Wireframe",
+                  "url": "合作券商（后续版本）.html"
+                },
+                {
+                  "id": "m8s87u",
+                  "pageName": "个性化（第二批，待评审）",
+                  "type": "Wireframe",
+                  "url": "个性化（第二批，待评审）.html",
+                  "children": [
+                    {
+                      "id": "agvp8w",
+                      "pageName": "默认配置（wjh）",
+                      "type": "Wireframe",
+                      "url": "默认配置（wjh）.html"
+                    }
+                  ]
+                },
+                {
+                  "id": "7re6cn",
+                  "pageName": "Cluster（后续版本）",
+                  "type": "Wireframe",
+                  "url": "cluster（后续版本）.html"
+                }
+              ]
+            },
+            {
+              "id": "8cs0hy",
+              "pageName": "关于 hbn（后续版本）",
+              "type": "Wireframe",
+              "url": "关于_hbn（后续版本）.html"
+            },
+            {
+              "id": "x32ldn",
+              "pageName": "版本更新（wjh）",
+              "type": "Wireframe",
+              "url": "版本更新（wjh）.html",
+              "children": [
+                {
+                  "id": "pczpo9",
+                  "pageName": "热门品种和游客配置",
+                  "type": "Wireframe",
+                  "url": "热门品种和游客配置.html"
+                }
+              ]
+            },
+            {
+              "id": "91i8bd",
+              "pageName": "下载中心",
+              "type": "Wireframe",
+              "url": "下载中心.html"
+            }
+          ]
+        },
+        {
+          "id": "",
+          "pageName": "PROP",
+          "type": "Folder",
+          "url": "",
+          "children": [
+            {
+              "id": "1fplzz",
+              "pageName": "官网配置",
+              "type": "Wireframe",
+              "url": "官网配置.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

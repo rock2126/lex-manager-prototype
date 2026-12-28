@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="robots" content="noindex, nofollow"/>
+   <title>盈亏计算</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="_runtime/gsr/4137/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/盈亏计算/styles.css" type="text/css" rel="stylesheet"/>
+    <script type="text/javascript">
+        AXSHARE_HOST_URL = '';
+        AXSHARE_HOST_SECURE_URL = '';
+        ACCOUNT_SERVICE_URL = '';
+        ACCOUNT_SERVICE_SECURE_URL = '';
+        ON_PREM_LDAP_ENABLED = 'false';
+        AXSHARE_CLIENT_URL = ''
+</script><script src="_runtime/gsr/4137/scripts/jquery-3.7.1.min.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/axQuery.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/globals.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axutils.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/annotation.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/axQuery.std.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/doc.js"></script>
+    <script src="_runtime/gsr/4137/scripts/messagecenter.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/events.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/recording.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/action.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/expr.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/geometry.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/flyout.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/model.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/repeater.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/sto.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/utils.temp.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/variables.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/drag.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/move.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/visibility.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/style.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/adaptive.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/tree.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/init.temp.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/legacy.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/viewer.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/math.js"></script>
+    <script src="_runtime/gsr/4137/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/盈亏计算/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return '_runtime/gsr/4137/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return '_runtime/gsr/4137/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+
+<script>
+    $(document).ready(function(){
+        $("iframe").each(function( index ) {
+            var iframeSrc = $(this).attr('src') || '';
+            if(iframeSrc.indexOf('http:') != -1){
+                $(this).attr('scrolling', 'auto');
+                $(this).css('overflow', 'auto');
+                $(this).attr('src', 'about:blank');
+            }
+        });
+    });
+</script></head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (Table) -->
+      <div id="u0" class="ax_default">
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u1" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u1.svg" id="u1_img" class="img generatedImage" viewbox="0 0 100 40">
+
+  <path d="M 1 1  L 100 1  L 100 40  L 1 40  L 1 1  Z " fill-rule="nonzero" fill="rgba(242, 242, 242, 1)" stroke="none" class="fill" />
+  <path d="M 0.5 1  L 0.5 40  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" />
+          </svg>
+          <div id="u1_text" class="text ">
+            <p><span>方向</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u2" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u2.svg" id="u2_img" class="img generatedImage" viewbox="100 0 611 40">
+
+  <path d="M 1 1  L 611 1  L 611 40  L 1 40  L 1 1  Z " fill-rule="nonzero" fill="rgba(242, 242, 242, 1)" stroke="none" transform="matrix(1 0 0 1 100 0 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 40  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 0 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 0 )" class="stroke" />
+          </svg>
+          <div id="u2_text" class="text ">
+            <p><span>公式（基准货币）</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u3" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u3.svg" id="u3_img" class="img generatedImage" viewbox="711 0 700 40">
+
+  <path d="M 1 1  L 699 1  L 699 40  L 1 40  L 1 1  Z " fill-rule="nonzero" fill="rgba(242, 242, 242, 1)" stroke="none" transform="matrix(1 0 0 1 711 0 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 40  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 0 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 0 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 40  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 0 )" class="stroke" />
+          </svg>
+          <div id="u3_text" class="text ">
+            <p><span>公式（转成存款货币）</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u4" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u4.svg" id="u4_img" class="img generatedImage" viewbox="0 40 100 120">
+
+  <path d="M 1 1  L 100 1  L 100 120  L 1 120  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 40 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 40 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 40 )" class="stroke" />
+          </svg>
+          <div id="u4_text" class="text ">
+            <p><span>买入</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u5" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u5.svg" id="u5_img" class="img generatedImage" viewbox="100 40 611 120">
+
+  <path d="M 1 1  L 611 1  L 611 120  L 1 120  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 40 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 40 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 40 )" class="stroke" />
+          </svg>
+          <div id="u5_text" class="text ">
+            <p><span>（平仓价格 * 合约大小 * 交易手数） ― （开仓价格 * 合约大小 * 交易手数）</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u6" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u6.svg" id="u6_img" class="img generatedImage" viewbox="711 40 700 120">
+
+  <path d="M 1 1  L 699 1  L 699 120  L 1 120  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 40 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 40 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 40 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 40 )" class="stroke" />
+          </svg>
+          <div id="u6_text" class="text ">
+            <p><span>[（平仓价格 * 合约大小 * 交易手数） ― （开仓价格 * 合约大小 * 交易手数）] * 计价货币 / 存款货币的买入价</span></p><p><span>或</span></p><p><span>[（平仓价格 * 合约大小 * 交易手数） ― （开仓价格 * 合约大小 * 交易手数）] / （存款货币 / 计价货币）的卖出价</span></p><p><span><br></span></p><p><span>如没有基准货币和存款货币的报价，则通过 USD来进行转换（下同）</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u7" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u7.svg" id="u7_img" class="img generatedImage" viewbox="0 160 100 120">
+
+  <path d="M 1 1  L 100 1  L 100 120  L 1 120  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 160 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 160 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 160 )" class="stroke" />
+          </svg>
+          <div id="u7_text" class="text ">
+            <p><span>卖出</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u8" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u8.svg" id="u8_img" class="img generatedImage" viewbox="100 160 611 120">
+
+  <path d="M 1 1  L 611 1  L 611 120  L 1 120  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 160 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 160 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 160 )" class="stroke" />
+          </svg>
+          <div id="u8_text" class="text ">
+            <p><span>（开仓价格 * 合约大小 * 交易手数） ― （平仓价格 * 合约大小 * 交易手数）</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u9" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u9.svg" id="u9_img" class="img generatedImage" viewbox="711 160 700 120">
+
+  <path d="M 1 1  L 699 1  L 699 120  L 1 120  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 160 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 160 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 160 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 120  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 160 )" class="stroke" />
+          </svg>
+          <div id="u9_text" class="text ">
+            <p><span>[（平仓价格 * 合约大小 * 交易手数） ― （开仓价格 * 合约大小 * 交易手数）] * 计价货币 / 存款货币的卖出价</span></p><p><span>或</span></p><p><span>[（平仓价格 * 合约大小 * 交易手数） ― （开仓价格 * 合约大小 * 交易手数）] / （存款货币 / 计价货币）的买入价</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u10" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u10.svg" id="u10_img" class="img generatedImage" viewbox="0 280 100 242">
+
+  <path d="M 1 1  L 100 1  L 100 242  L 1 242  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 280 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 242  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 280 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 280 )" class="stroke" />
+          </svg>
+          <div id="u10_text" class="text ">
+            <p><span>买入</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u11" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u11.svg" id="u11_img" class="img generatedImage" viewbox="100 280 611 242">
+
+  <path d="M 1 1  L 611 1  L 611 242  L 1 242  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 280 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 242  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 280 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 280 )" class="stroke" />
+          </svg>
+          <div id="u11_text" class="text ">
+            <p><span>（平仓价格 - 开仓价格） * 合约大小 * 交易手数</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u12" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u12.svg" id="u12_img" class="img generatedImage" viewbox="711 280 700 242">
+
+  <path d="M 1 1  L 699 1  L 699 242  L 1 242  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 280 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 242  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 280 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 280 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 242  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 280 )" class="stroke" />
+          </svg>
+          <div id="u12_text" class="text ">
+            <p><span>盈利的</span></p><p><span>（平仓价格 - 开仓价格） * 合约大小 * 交易手数 * 计价货币 / 存款货币卖出价</span></p><p><span>亏损的</span></p><p><span>（平仓价格 - 开仓价格） * 合约大小 * 交易手数 * 计价货币 / 存款货币买入价</span></p><p><span><br></span></p><p><span>或</span></p><p><span><br></span></p><p><span>盈利的</span></p><p><span>（平仓价格 - 开仓价格） * 合约大小 * 交易手数&nbsp; / （存款货币 / 计价货币）买入价</span></p><p><span>亏损的</span></p><p><span>（平仓价格 - 开仓价格） * 合约大小 * 交易手数&nbsp; / （存款货币 / 计价货币）卖出价</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u13" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u13.svg" id="u13_img" class="img generatedImage" viewbox="0 522 100 224">
+
+  <path d="M 1 1  L 100 1  L 100 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 522 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 522 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 522 )" class="stroke" />
+          </svg>
+          <div id="u13_text" class="text ">
+            <p><span>卖出</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u14" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u14.svg" id="u14_img" class="img generatedImage" viewbox="100 522 611 224">
+
+  <path d="M 1 1  L 611 1  L 611 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 522 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 522 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 522 )" class="stroke" />
+          </svg>
+          <div id="u14_text" class="text ">
+            <p><span>（开仓价格 - 平仓价格） * 合约大小 * 交易手数</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u15" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u15.svg" id="u15_img" class="img generatedImage" viewbox="711 522 700 224">
+
+  <path d="M 1 1  L 699 1  L 699 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 522 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 522 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 522 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 522 )" class="stroke" />
+          </svg>
+          <div id="u15_text" class="text ">
+            <p><span>盈利的</span></p><p><span>（开仓价格 - 平仓价格） * 合约大小 * 交易手数 * 计价货币 / 存款货币卖出价</span></p><p><span>亏损的</span></p><p><span>（开仓价格 - 平仓价格） * 合约大小 * 交易手数* 计价货币 / 存款货币买入价</span></p><p><span><br></span></p><p><span>或</span></p><p><span><br></span></p><p><span>盈利的</span></p><p><span>（开仓价格 - 平仓价格） * 合约大小 * 交易手数&nbsp; / （存款货币 / 计价货币）买入价</span></p><p><span>亏损的</span></p><p><span>（开仓价格 - 平仓价格） * 合约大小 * 交易手数&nbsp; / （存款货币 / 计价货币）卖出价</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u16" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u16.svg" id="u16_img" class="img generatedImage" viewbox="0 746 100 224">
+
+  <path d="M 1 1  L 100 1  L 100 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 746 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 746 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 746 )" class="stroke" />
+          </svg>
+          <div id="u16_text" class="text ">
+            <p><span>买入</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u17" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u17.svg" id="u17_img" class="img generatedImage" viewbox="100 746 611 224">
+
+  <path d="M 1 1  L 611 1  L 611 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 746 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 746 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 746 )" class="stroke" />
+          </svg>
+          <div id="u17_text" class="text ">
+            <p><span>（平仓价格 ― 开仓价格） * 交易手数 * 报价价格 / 报价大小</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u18" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u18.svg" id="u18_img" class="img generatedImage" viewbox="711 746 700 224">
+
+  <path d="M 1 1  L 699 1  L 699 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 746 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 746 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 746 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 746 )" class="stroke" />
+          </svg>
+          <div id="u18_text" class="text ">
+            <p><span>盈利的</span></p><p><span>（平仓价格 ― 开仓价格） * 交易手数 * 报价价格 / 报价大小 * 计价货币&nbsp; /存款货币卖出价</span></p><p><span>亏损的</span></p><p><span>（平仓价格 ― 开仓价格） * 交易手数 * 报价价格 / 报价大小 * 计价货币 / 存款货币买入价</span></p><p><span><br></span></p><p><span>或</span></p><p><span><br></span></p><p><span>盈利的</span></p><p><span>（平仓价格 ― 开仓价格） * 交易手数 * 报价价格 / 报价大小 / （存款货币 / 计价货币）买入价</span></p><p><span>亏损的</span></p><p><span>（平仓价格 ― 开仓价格） * 交易手数 * 报价价格 / 报价大小&nbsp; / （存款货币 / 计价货币）卖出价</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u19" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u19.svg" id="u19_img" class="img generatedImage" viewbox="0 970 100 224">
+
+  <path d="M 1 1  L 100 1  L 100 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 970 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 970 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 970 )" class="stroke" />
+          </svg>
+          <div id="u19_text" class="text ">
+            <p><span>卖出</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u20" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u20.svg" id="u20_img" class="img generatedImage" viewbox="100 970 611 224">
+
+  <path d="M 1 1  L 611 1  L 611 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 970 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 970 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 970 )" class="stroke" />
+          </svg>
+          <div id="u20_text" class="text ">
+            <p><span>（开仓价格 ― 平仓价格） * 交易手数 * 报价价格 / 报价大小</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u21" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u21.svg" id="u21_img" class="img generatedImage" viewbox="711 970 700 224">
+
+  <path d="M 1 1  L 699 1  L 699 224  L 1 224  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 970 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 970 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 970 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 224  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 970 )" class="stroke" />
+          </svg>
+          <div id="u21_text" class="text ">
+            <p><span>盈利的</span></p><p><span>（开仓价格 ― 平仓价格） * 交易手数 * 报价价格 / 报价大小 * 计价货币 / 存款货币卖出价</span></p><p><span>亏损的</span></p><p><span>（开仓价格 ― 平仓价格） * 交易手数 * 报价价格 / 报价大小 * 计价货币 / 存款货币买入价</span></p><p><span><br></span></p><p><span>或</span></p><p><span><br></span></p><p><span>盈利的</span></p><p><span>（开仓价格 ― 平仓价格） * 交易手数 * 报价价格 / 报价大小&nbsp; / （存款货币 / 计价货币）买入价</span></p><p><span>亏损的</span></p><p><span>（开仓价格 ― 平仓价格） * 交易手数 * 报价价格 / 报价大小&nbsp; / （存款货币 / 计价货币）卖出价</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u22" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u22.svg" id="u22_img" class="img generatedImage" viewbox="0 1194 100 224">
+
+  <path d="M 1 1  L 100 1  L 100 223  L 1 223  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 1194 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 223  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+  <path d="M 0 0.5  L 100 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+  <path d="M 0 223.5  L 100 223.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+          </svg>
+          <div id="u22_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u23" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u23.svg" id="u23_img" class="img generatedImage" viewbox="100 1194 611 224">
+
+  <path d="M 1 1  L 611 1  L 611 223  L 1 223  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 100 1194 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 223  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 1194 )" class="stroke" />
+  <path d="M 0 0.5  L 611 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 1194 )" class="stroke" />
+  <path d="M 0 223.5  L 611 223.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 100 1194 )" class="stroke" />
+          </svg>
+          <div id="u23_text" class="text ">
+            <p><span>价格/100 * 面值 * 交易手数 * 合约大小 + 应计利息 * 交易手数 * 合约大小</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u24" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u24.svg" id="u24_img" class="img generatedImage" viewbox="711 1194 700 224">
+
+  <path d="M 1 1  L 699 1  L 699 223  L 1 223  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 711 1194 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 223  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 1194 )" class="stroke" />
+  <path d="M 0 0.5  L 700 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 1194 )" class="stroke" />
+  <path d="M 699.5 1  L 699.5 223  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 1194 )" class="stroke" />
+  <path d="M 0 223.5  L 700 223.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 711 1194 )" class="stroke" />
+          </svg>
+          <div id="u24_text" class="text ">
+            <p><span>盈利的</span></p><p><span>[ 价格 /100 * 面值 * 交易手数 * 合约大小 + 应计利息 * 交易手数 * 合约大小 ] * 计价货币 / 存款货币卖出价</span></p><p><span>亏损的</span></p><p><span>[ 价格 /100 * 面值 * 交易手数 * 合约大小 + 应计利息 * 交易手数 * 合约大小 ]&nbsp; * 计价货币 / 存款货币买入价</span></p><p><span><br></span></p><p><span>或</span></p><p><span><br></span></p><p><span>盈利的</span></p><p><span>[ 价格 /100 * 面值 * 交易手数 * 合约大小 + 应计利息 * 交易手数 * 合约大小 ]&nbsp;&nbsp; / （存款货币 / 计价货币）买入价</span></p><p><span>亏损的</span></p><p><span>[ 价格 /100 * 面值 * 交易手数 * 合约大小 + 应计利息 * 交易手数 * 合约大小 ]&nbsp;&nbsp; / （存款货币 / 计价货币）卖出价</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Table) -->
+      <div id="u25" class="ax_default">
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u26" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u26.svg" id="u26_img" class="img generatedImage" viewbox="0 0 218 40">
+
+  <path d="M 1 1  L 217 1  L 217 40  L 1 40  L 1 1  Z " fill-rule="nonzero" fill="rgba(242, 242, 242, 1)" stroke="none" class="fill" />
+  <path d="M 0.5 1  L 0.5 40  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" />
+  <path d="M 0 0.5  L 218 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" />
+  <path d="M 217.5 1  L 217.5 40  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" class="stroke" />
+          </svg>
+          <div id="u26_text" class="text ">
+            <p><span>计算类型</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u27" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u27.svg" id="u27_img" class="img generatedImage" viewbox="0 40 218 241">
+
+  <path d="M 1 1  L 217 1  L 217 241  L 1 241  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 40 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 241  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 40 )" class="stroke" />
+  <path d="M 0 0.5  L 218 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 40 )" class="stroke" />
+  <path d="M 217.5 1  L 217.5 241  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 40 )" class="stroke" />
+          </svg>
+          <div id="u27_text" class="text ">
+            <p><span>外汇</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u28" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u28.svg" id="u28_img" class="img generatedImage" viewbox="0 281 218 464">
+
+  <path d="M 1 1  L 217 1  L 217 464  L 1 464  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 281 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 464  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 281 )" class="stroke" />
+  <path d="M 0 0.5  L 218 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 281 )" class="stroke" />
+  <path d="M 217.5 1  L 217.5 464  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 281 )" class="stroke" />
+          </svg>
+          <div id="u28_text" class="text ">
+            <p><span>差价合约 (CFD)</span></p><p><span>差价合约指标</span></p><p><span>差价合约杠杆</span></p><p><span>交易所股票</span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u29" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u29.svg" id="u29_img" class="img generatedImage" viewbox="0 745 218 449">
+
+  <path d="M 1 1  L 217 1  L 217 449  L 1 449  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 745 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 449  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 745 )" class="stroke" />
+  <path d="M 0 0.5  L 218 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 745 )" class="stroke" />
+  <path d="M 217.5 1  L 217.5 449  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 745 )" class="stroke" />
+          </svg>
+          <div id="u29_text" class="text ">
+            <p><span>期货</span></p><p><span>外汇期货</span></p><p><span>FORTS期货</span></p><p><span>交易所期权</span></p><p><span>交易所预付款期权 </span></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Table cell) -->
+        <div id="u30" class="ax_default transition notrs">
+          <svg data="_assets/gsc/67H3OT/c0/75/f0/c075f093de11408eb759b8bc397a8e2e/images/%E7%9B%88%E4%BA%8F%E8%AE%A1%E7%AE%97/__pid_208aba9b-594/u30.svg" id="u30_img" class="img generatedImage" viewbox="0 1194 218 224">
+
+  <path d="M 1 1  L 217 1  L 217 223  L 1 223  L 1 1  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 0 1194 )" class="fill" />
+  <path d="M 0.5 1  L 0.5 223  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+  <path d="M 0 0.5  L 218 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+  <path d="M 217.5 1  L 217.5 223  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+  <path d="M 0 223.5  L 218 223.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(121, 121, 121, 1)" fill="none" transform="matrix(1 0 0 1 0 1194 )" class="stroke" />
+          </svg>
+          <div id="u30_text" class="text ">
+            <p><span>交易所债券</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u31" class="ax_default paragraph transition notrs">
+        <div id="u31_div" class=""></div>
+        <div id="u31_text" class="text ">
+          <p><span>最终计算的盈亏值按照利润货币的小数位取整（四舍五入）</span></p><p><span>如：EUR/USD 的 5 位小数，USD/JPY 的 3 位小数</span></p>
+        </div>
+      </div>
+    </div>
+    <script src="_runtime/gsr/4137/scripts/axure/ios.js"></script>
+  <script type='text/javascript'>
+                    (function() {
+                        if ($axure && $axure.loadDocument) {
+                            window.parent.postMessage("isAxurePrototype", "*");
+                            var origLoadDocument = $axure.loadDocument;
+                            $axure.loadDocument = function(doc) {
+                                doc.configuration.prototypeId = '67H3OT';
+                                doc.configuration.loadFeedbackPlugin = false;
+                                doc.configuration.isAxshare = false;
+                                doc.configuration.projectName = 'LEX 交易后台';
+                                origLoadDocument(doc);
+                            };
+                        }
+                    })();
+                </script></body>
+</html>
