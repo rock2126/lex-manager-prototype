@@ -570,7 +570,7 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
         if(hasChildren) {
             margin = (9 + level * 17);
             if (isFolder) {
-                returnVal = "<li class='sitemapNode sitemapExpandableNode'><div class='sitemapHover'><div class='sitemapPageLinkContainer sitemapPlusMinusLink' style='margin-left:" + margin + "px'><span class='sitemapPlus'></span>";
+                returnVal = "<li class='sitemapNode sitemapExpandableNode'><div class='sitemapHover'><div class='sitemapPageLinkContainer sitemapPlusMinusLink' style='margin-left:" + margin + "px'><span class='sitemapMinus'></span>";
             } else {
                 returnVal = "<li class='sitemapNode sitemapExpandableNode'><div class='sitemapHover'><div class='sitemapPageLinkContainer' style='margin-left:" + margin + "px'><a class='sitemapPlusMinusLink'><span class='sitemapMinus'></span></a>";
             }
@@ -594,7 +594,7 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
         returnVal += "</div></div>";
 
         if(hasChildren) {
-            returnVal += isFolder ? "<ul style='display: none;'>" : "<ul>";
+            returnVal += "<ul>";
             for(var i = 0; i < node.children.length; i++) {
                 var child = node.children[i];
                 returnVal += generateNode(child, level + 1);

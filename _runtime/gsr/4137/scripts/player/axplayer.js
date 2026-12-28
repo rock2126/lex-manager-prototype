@@ -55,8 +55,7 @@ var toolBarOnly = true;
         var cHash = getHashStringVar(SITEMAP_COLLAPSE_VAR_NAME);
         _settings.startCollapsed = cHash == SITEMAP_COLLAPSE_VALUE;
         if (cHash == SITEMAP_CLOSE_VALUE) closePlayer();
-        var gHash = getHashStringVar(PLUGIN_VAR_NAME);
-        _settings.startPluginGid = gHash;
+        _settings.startPluginGid = getHashStringVar(PLUGIN_VAR_NAME) || (cHash ? '' : '1');
 
         $axure.player.settings = _settings;
 
@@ -198,6 +197,10 @@ var toolBarOnly = true;
         }
 
         if (data == '1') {
+            if ($axure.player.isMobileMode() && $axure.player.settings.startPluginGid.includes('1')) {
+                expand();
+                $('#mHideSidebar').css('left', 25 - $('#sitemapHost').position().left);
+            }
             $('#interfaceControlFrame').animate({ opacity: 1 }, 200);
         }
 
