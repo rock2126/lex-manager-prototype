@@ -11,6 +11,7 @@
     "pe0qMImSLYBIv1o4X1M8cfe6.ttf"
   ],
   "localizedVendorScripts": [
-    "_assets/vendor/axhub.0.1.0.js"
+    "_assets/vendor/axhub.0.1.0.js",
+    "_assets/vendor/axhub.0.1.0.bak.js"
   ]
 }
