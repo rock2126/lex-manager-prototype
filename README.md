@@ -21,3 +21,11 @@ python3 -m http.server 8765 --bind 127.0.0.1
 示例域名以 `.example` 结尾，原有内部文档链接已替换为演示地址。页面中的第三方产品名用于说明接口或兼容性。
 
 “版本更新”页的两张图表使用本地 Axhub 脚本。断网时仍可查看，G2 的使用统计已关闭。
+
+## 构建与发布
+
+在 Git 工作区用 Node.js 运行 `node build.mjs`。构建会重建 `dist/`，合并 Axure 公共脚本，并把页面、脚本、图片和样式放进按内容生成的版本目录。入口页每次检查更新，版本目录的浏览器缓存期为一年。新增原型资源需要先加入 Git 索引。
+
+用 `python3 -m http.server 8765 --bind 127.0.0.1 --directory dist` 可在本地检查打包后的首页和菜单。Cloudflare 的缓存响应头和重定向由托管环境处理。
+
+在仓库根目录使用 Cloudflare CLI 发布到 [prototype.vtstrade.com](https://prototype.vtstrade.com/)。先执行 `cf deploy dist --dry-run`，核对 Worker 为 `lex-manager-prototype`，再执行 `cf deploy --prebuilt`。发布后刷新已打开的标签页，以切换到新版本。

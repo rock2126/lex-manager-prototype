@@ -27,6 +27,9 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
     var currentPageLoc = '';
     var currentPlayerLoc = '';
     var currentPageHashString = '';
+    var prefetchTimer;
+    var prefetchedPages = new Set();
+    var loadingTimer;
 
     $(window.document).ready(function() {
         $axure.player.createPluginHost({
@@ -57,7 +60,15 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
 
         $('.sitemapPlusMinusLink').click(collapse_click);
         $('#expandCollapseAll').click(expandCollapseAll_click);
-        $('.sitemapPageLink').parent().mousedown(node_click);
+        var $tree = $('#sitemapTreeContainer');
+        $tree.find('.sitemapPageLink').parent().mousedown(node_click);
+        $tree.on('pointerenter focusin', '.sitemapPageLink', schedulePrefetch)
+            .on('pointerleave focusout', '.sitemapPageLink', cancelPrefetch)
+            .on('scroll', cancelPrefetch)
+            .on('keydown', '.sitemapPageLink', function(event) {
+                if (event.key === 'Enter' && !event.repeat) $(this).parent().mousedown();
+            });
+        $('#mainFrame').on('load', clearLoading);
 
         $('#interfaceAdaptiveViewsListContainer').hide();
 
@@ -165,7 +176,11 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
 
             $axure.messageCenter.postMessage('finishInit');
 
-            showMainPanel();
+            $('#mainPanel').css('opacity', 1);
+            clearLoading();
+            cancelPrefetch();
+            prefetchedPages.clear();
+            $('link.sitemapPrefetch').remove();
             return false;
         });
 
@@ -346,20 +361,48 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
         $('#searchBox').keyup();
     }
 
-    function node_click(event) {
-        hideMainPanel();
-        $('#sitemapTreeContainer').find('.sitemapHighlight').removeClass('sitemapHighlight');
-        $(this).parent().addClass('sitemapHighlight');
-        $axure.page.navigate($(this).children('.sitemapPageLink')[0].getAttribute('nodeUrl'), true);
+    function cancelPrefetch() {
+        clearTimeout(prefetchTimer);
     }
 
-    function hideMainPanel() {
-        $('#mainPanel').css('opacity', '0');
-        $('#clippingBounds').css('opacity', '0');
+    function schedulePrefetch(event) {
+        cancelPrefetch();
+        if (loadingTimer || (event.type === 'pointerenter' && event.originalEvent.pointerType !== 'mouse')) return;
+        var url = this.getAttribute('nodeUrl');
+        if (url === currentNodeUrl || prefetchedPages.has(url) || prefetchedPages.size >= 4) return;
+        if (!/^[^/\\:?#]+\.html$/.test(url)) return;
+
+        prefetchTimer = setTimeout(function() {
+            var connection = navigator.connection;
+            if (document.hidden || !/^https?:$/.test(location.protocol)) return;
+            if (connection && (connection.saveData || /2g|3g/.test(connection.effectiveType))) return;
+
+            if (new URL(document.baseURI).origin !== location.origin) return;
+            prefetchedPages.add(url);
+            var assets = 'files/' + url.slice(0, -5) + '/';
+            ['data.js', 'styles.css'].forEach(function(file) {
+                var link = document.createElement('link');
+                link.rel = 'prefetch';
+                link.className = 'sitemapPrefetch';
+                link.href = new URL(assets + file, document.baseURI).href;
+                document.head.appendChild(link);
+            });
+        }, 120);
     }
-    function showMainPanel() {
-        $('#mainPanel').animate({ opacity: 1 }, 10);
-        $('#clippingBounds').animate({ opacity: 1 }, 10);
+
+    function clearLoading() {
+        clearTimeout(loadingTimer);
+        loadingTimer = null;
+        $('#sitemapTreeContainer .sitemapLoading').removeClass('sitemapLoading');
+    }
+
+    function node_click(event) {
+        cancelPrefetch();
+        clearLoading();
+        $('#sitemapTreeContainer').find('.sitemapHighlight').removeClass('sitemapHighlight');
+        $(this).parent().addClass('sitemapHighlight sitemapLoading');
+        loadingTimer = setTimeout(clearLoading, 12000);
+        $axure.page.navigate($(this).children('.sitemapPageLink')[0].getAttribute('nodeUrl'), true);
     }
 
     $axure.messageCenter.addMessageListener(function(message, data) {
@@ -580,7 +623,7 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
         }
 
         if(!isFolder) {
-            returnVal += "<a class='sitemapPageLink' nodeUrl='" + node.url + "'>";
+            returnVal += "<a class='sitemapPageLink' role='link' tabindex='0' nodeUrl='" + node.url + "'>";
             allNodeUrls.push(node.url);
         }
         returnVal += "<span class='sitemapPageIcon";

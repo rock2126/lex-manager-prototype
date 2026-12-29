@@ -321,7 +321,7 @@ var toolBarOnly = true;
         }
 
         if($axure.player.settings != null && !$axure.player.settings.isExpo) {
-            const linkUrlWithVars = $axure.getLinkUrlWithVars(getInitialUrl());
+            const linkUrlWithVars = $axure.getLinkUrlWithVars(new URL(getInitialUrl(), document.baseURI).href);
             mainFrame.contentWindow.location.href = linkUrlWithVars;
         }
     }
@@ -3067,9 +3067,7 @@ var toolBarOnly = true;
             // if this is a relative url...
             var urlToLoad;
             if (url.indexOf(':') < 0 || url[0] == '/') {
-                var winHref = window.location.href;
-                var page = winHref.substring(0, winHref.lastIndexOf('/') + 1) + url;
-                urlToLoad = page;
+                urlToLoad = new URL(url, document.baseURI).href;
             } else {
                 urlToLoad = url;
             }
