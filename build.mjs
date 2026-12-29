@@ -59,19 +59,39 @@ function viewerScript(file) {
     // Only the inner pages use the jQuery UI widgets appended to the core library.
     code = code.split('/*! jQuery UI -')[0];
   }
-  return '<script>' + code.replace(/<\/script/gi, '<\\/script') + '</script>';
+  return code;
 }
 
-const plugins = [...read('data/document.js').matchAll(/"((?:plugins|_runtime)\/[^"]+\.(?:css|js))"/g)]
-  .map(match => match[1]);
-const shell = read('index.html')
-  .replace('<head>', '<head>\n' + base)
+const doc = new Script(read('data/document.js')).runInNewContext({
+  $axure: { loadDocument: data => data },
+});
+const renderTree = new Script(read('plugins/sitemap/tree.js') + '\nrenderSitemapTree').runInNewContext();
+const menu = `<nav id="startupMenu" aria-label="LEX 交易后台">
+  <strong>LEX 交易后台</strong>
+  <output>正在载入页面…</output>
+  <ul class="sitemapTree">${renderTree(doc.sitemap.rootNodes)}</ul>
+</nav>
+<script>${read('plugins/sitemap/startup.js')}</script>
+<script src="player.js"></script>`;
+
+const index = read('index.html');
+const start = index.indexOf('<!-- 11.0.0.4137 -->');
+if (start < 0) throw new Error('Missing Axure player scripts');
+const player = [...index.slice(start).matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)]
+  .map(([, attrs, code]) => {
+    const src = attrs.match(/src="([^"]+)"/);
+    return src ? viewerScript(src[1]) : code;
+  });
+const viewer = [...player, ...doc.additionalJs.map(viewerScript)].join('\n;\n')
+  .replace('origLoadDocument(doc);', 'doc.additionalJs = []; doc.additionalCss = []; origLoadDocument(doc);');
+new Script(viewer);
+write(prefix + '/player.js', viewer);
+const styles = [...doc.additionalCss, 'plugins/sitemap/styles/startup.css'].map(viewerStyles).join('\n');
+const shell = index.slice(0, start)
+  .replace('<head>', '<head>\n' + base + '\n<link rel="preload" href="player.js" as="script">\n<link rel="prefetch" href="page.js" as="script">')
   .replace(/<link type="text\/css" href="([^"]+)" rel="Stylesheet" \/>/g, (_, file) => viewerStyles(file))
-  .replace(/<script src="([^"]+)"><\/script>/g, (_, file) => viewerScript(file))
-  .replace('origLoadDocument(doc);', 'doc.additionalJs = []; doc.additionalCss = []; origLoadDocument(doc);')
-  .replace('</head>', () => plugins.filter(f => f.endsWith('.css')).map(viewerStyles).join('\n') + '</head>')
-  .replace('</body>', () => plugins.filter(f => f.endsWith('.js')).map(viewerScript).join('\n') + '</body>');
-write('index.html', shell);
+  .replace('</head>', () => styles + '</head>');
+write('index.html', shell + menu + '\n</body></html>');
 
 const redirects = ['/ /index.html 200'];
 const previous = process.argv[2];

@@ -587,12 +587,7 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
         ///////////////////
 
         treeUl += "<div id='sitemapTreeContainer'>";
-        treeUl += "<ul class='sitemapTree' style='clear:both;'>";
-        var rootNodes = $axure.document.sitemap.rootNodes;
-        for(var i = 0; i < rootNodes.length; i++) {
-            treeUl += generateNode(rootNodes[i], 0);
-        }
-        treeUl += "</ul></div>";
+        treeUl += "</div>";
 
         if (!MOBILE_DEVICE) {
             treeUl += "<div id='changePageInstructions' class='pageSwapInstructions'>Use  ";
@@ -604,47 +599,17 @@ var openPreviousPage = $axure.player.openPreviousPage = function () {
         }
 
         $('#sitemapHost').html(treeUl);
-    }
-
-    function generateNode(node, level) {
-        var hasChildren = (node.children && node.children.length > 0);
-        var margin, returnVal;
-        var isFolder = node.type == "Folder";
-        if(hasChildren) {
-            margin = (9 + level * 17);
-            if (isFolder) {
-                returnVal = "<li class='sitemapNode sitemapExpandableNode'><div class='sitemapHover'><div class='sitemapPageLinkContainer sitemapPlusMinusLink' style='margin-left:" + margin + "px'><span class='sitemapMinus'></span>";
-            } else {
-                returnVal = "<li class='sitemapNode sitemapExpandableNode'><div class='sitemapHover'><div class='sitemapPageLinkContainer' style='margin-left:" + margin + "px'><a class='sitemapPlusMinusLink'><span class='sitemapMinus'></span></a>";
-            }
+        var startup = document.getElementById('startupMenu');
+        var tree = document.getElementById('sitemapTreeContainer');
+        if (startup) {
+            var list = startup.querySelector('ul');
+            var position = list.scrollTop;
+            tree.appendChild(list);
+            tree.scrollTop = position;
+            startup.remove();
         } else {
-            margin = (19 + level * 17);
-            returnVal = "<li class='sitemapNode sitemapLeafNode'><div class='sitemapHover'><div class='sitemapPageLinkContainer' style='margin-left:" + margin + "px'>";
+            tree.innerHTML = '<ul class="sitemapTree">' + renderSitemapTree($axure.document.sitemap.rootNodes) + '</ul>';
         }
-
-        if(!isFolder) {
-            returnVal += "<a class='sitemapPageLink' role='link' tabindex='0' nodeUrl='" + node.url + "'>";
-            allNodeUrls.push(node.url);
-        }
-        returnVal += "<span class='sitemapPageIcon";
-		if(node.type == "Flow"){ returnVal += " sitemapFlowIcon";}
-        if(isFolder) { returnVal += " sitemapFolderIcon"; }
-
-        returnVal += "'></span><span class='sitemapPageName'>";
-        returnVal += $('<div/>').text(node.pageName).html();
-        returnVal += "</span>";
-        if(!isFolder) returnVal += "</a>";
-        returnVal += "</div></div>";
-
-        if(hasChildren) {
-            returnVal += "<ul>";
-            for(var i = 0; i < node.children.length; i++) {
-                var child = node.children[i];
-                returnVal += generateNode(child, level + 1);
-            }
-            returnVal += "</ul>";
-        }
-        returnVal += "</li>";
-        return returnVal;
+        allNodeUrls = Array.from(tree.querySelectorAll('.sitemapPageLink'), link => link.getAttribute('nodeUrl'));
     }
 })();
