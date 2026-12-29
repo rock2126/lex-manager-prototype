@@ -16,6 +16,7 @@ const sources = execFileSync('git', ['ls-files', '-z'], { maxBuffer: 4_000_000 }
     /^(?:[^/]+\.html|shouldShow\w+Hint)$/.test(file));
 for (const file of sources) hash.update(file).update(readFileSync(file));
 const prefix = 'v/' + hash.digest('hex').slice(0, 16);
+const base = '<base href="/' + prefix + '/">';
 
 function write(file, data) {
   const destination = 'dist/' + file;
@@ -53,7 +54,7 @@ const preload = ['data/document.js', 'plugins/sitemap/sitemap.js', 'plugins/debu
   'plugins/page_notes/page_notes.js', '_runtime/gsr/4137/scripts/hintmanager.js']
   .map(file => '<link rel="preload" as="script" href="' + file + '">').join('\n');
 write('index.html', replaceScripts(shell, player, 'player.js')
-  .replace('<head>', '<head>\n<base href="/' + prefix + '/">\n' + preload));
+  .replace('<head>', '<head>\n' + base + '\n' + preload));
 
 const redirects = ['/ /index.html 200'];
 for (const dir of ['_runtime', '_assets', 'data', 'plugins', 'files', 'resources']) {
@@ -69,9 +70,9 @@ for (const file of sources) {
     if (tags.length !== shared.length || tags.some((tag, i) => tag[1] !== shared[i][1])) {
       throw new Error('Unexpected script order in ' + file);
     }
-    write(prefix + '/' + file, replaceScripts(html, tags, 'page.js'));
-    const url = encodeURI(file);
-    redirects.push('/' + url + ' /' + prefix + '/' + url + ' 302');
+    const packed = replaceScripts(html, tags, 'page.js');
+    write(prefix + '/' + file, packed);
+    write(file, packed.replace('<head>', '<head>\n' + base));
     entries.delete(file);
   } else if (file.startsWith('shouldShow')) {
     write(file, readFileSync(file));
